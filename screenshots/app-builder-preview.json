@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lilt — speak, then send",
+      "hasCanvas": false,
+      "bodyTextLen": 1150,
+      "bodyTextHash": "799569ba62a5d57d3311b63e304b55cfad43eb8f9e1a6034f3222f3cfd400937",
+      "bodyTextPrefix": "Lilt Speak messy. Send clean. Dictation language English English",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lilt — speak, then send",
+      "hasCanvas": false,
+      "bodyTextLen": 1051,
+      "bodyTextHash": "8d4b176c44af865dc1c43fe74f755d62315c362a47c34c7cabfbcd8572f9a9b2",
+      "bodyTextPrefix": "Lilt Dictation language English English (UK) Spanish French Germ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

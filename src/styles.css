@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
+
+  --color-linen: #efe6d6;
+  --color-paper: #f7f1e6;
+  --color-ink: #1c1814;
+  --color-muted: #5e564c;
+  --color-line: #e0d3c0;
+  --color-forest: #1b6b4a;
+  --color-forest-deep: #0f3d2b;
+  --color-moss: #dceadf;
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-linen);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-moss);
+    color: var(--color-ink);
+  }
+}
+
+.draft {
+  field-sizing: content;
+}
+
+.dock-pad {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@keyframes lilt-pulse {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-forest) 40%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 12px transparent;
+  }
+}
+
+.mic-live {
+  animation: lilt-pulse 1.5s ease-out infinite;
+}
+
+@keyframes lilt-bar {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: center;
+  transform: scaleY(0.3);
+}
+
+.eq-live {
+  animation: lilt-bar 0.7s ease-in-out infinite alternate;
+}
+
+.eq-live:nth-child(2) {
+  animation-delay: 80ms;
+}
+.eq-live:nth-child(3) {
+  animation-delay: 160ms;
+}
+.eq-live:nth-child(4) {
+  animation-delay: 40ms;
+}
+.eq-live:nth-child(5) {
+  animation-delay: 200ms;
+}
+.eq-live:nth-child(6) {
+  animation-delay: 120ms;
+}
+.eq-live:nth-child(7) {
+  animation-delay: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mic-live,
+  .eq-live {
+    animation: none;
+  }
+}
